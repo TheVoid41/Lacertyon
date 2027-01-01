@@ -11,7 +11,7 @@ If you discover a security vulnerability in Lacertyon, please report it privatel
 
 Preferred methods:
 - GitHub Security Advisories 
-- Discord Support Ticket on the Lacertyon Support and Utility Discord Server - https://discord.gg/7xM7f9bKTw
+- Discord Support Ticket on the Lacertyon Support and Utility Discord Server - https://discord.gg/V4Q6GbBUhN
 
 Please include:
 - A clear description of the issue
